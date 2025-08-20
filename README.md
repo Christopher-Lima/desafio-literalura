@@ -9,9 +9,9 @@ Catálogo de livros com consumo da API Gutendex e persistência no Postgres.
 - IntelliJ IDEA (recomendado)
 
 ## Rodar local
-1. Configure o PostgreSQL (DB `literalura`, user `literalura`, senha `literalura123`).
+1. Configure o PostgreSQL
 2. Ajuste `src/main/resources/application.properties` se necessário.
-3. Rode a app pelo IntelliJ ou: `mvn spring-boot:run`.
+3. Rode a app
 
 ## Menu
 1. Buscar livro pelo título (Gutendex) e salvar
